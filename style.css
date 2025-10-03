@@ -1,0 +1,88 @@
+:root {
+  --blue-color: #37517e;
+}
+.hero {
+  background-color: #37517e;
+}
+
+.hero a {
+  color: aliceblue !important;
+}
+.header {
+  background-color: rgb(55, 81, 126);
+}
+
+.dropdown-menu a {
+  color: black !important;
+}
+.gray-line {
+  width: 150px;
+  height: 1.5px;
+  background-color: red;
+  margin: 0.5rem auto;
+  border-radius: 10px;
+  position: relative;
+}
+.blue-line {
+  position: absolute;
+  width: 50px;
+  height: 4px;
+  background-color: black;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.floating-img {
+  animation: float 3s ease-in-out infinite;
+}
+.text-sm {
+  font-size: 0.8rem !important;
+}
+
+.service-card {
+  transition: all 0.4s ease;
+}
+.service-card:hover {
+  transform: translateY(-10px);
+}
+.service-card:hover h5 {
+  color: rgb(24, 111, 173) !important;
+}
+.text-blue {
+  color: var(--blue-color) !important;
+}
+.card-work img,
+.card-content {
+  transition: all 0.7s;
+}
+.card-work {
+  overflow: hidden;
+}
+
+.card-work:hover img {
+  transform: scale(1.1);
+}
+.card-work:hover .card-content {
+  transform: translateY(-10px);
+}
+.img-part {
+  background: linear-gradient(
+      to right,
+      rgba(55, 81, 126, 0.5),
+      rgba(55, 81, 126, 0.7)
+    ),
+    url(https://bootstrapmade.com/content/demo/Arsha/assets/img/bg/bg-8.webp);
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
